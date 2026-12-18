@@ -75,5 +75,13 @@
         <li><a class="hover:text-white" href="/sitemap.xml">Sitemap</a></li>
       </ul>
     </div>
+    {%- if site.demo.enabled %}
+    <div class="container-site pb-6">
+      <p class="inline-flex items-center gap-2 rounded-full bg-white/8 px-3 py-1 text-xs text-white/70 ring-1 ring-white/15">
+        {% icon "info", "size-4 text-gorse-400" %}
+        <span>Preview website by <a href="{{ site.demo.agencyUrl }}" class="font-semibold text-white underline underline-offset-2" rel="noopener">{{ site.demo.agency }}</a>, not yet live</span>
+      </p>
+    </div>
+    {%- endif %}
   </div>
 </footer>

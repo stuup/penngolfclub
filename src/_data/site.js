@@ -40,4 +40,12 @@ export default {
   },
   // Add the club's social profiles here and they appear in the footer automatically.
   social: [],
+  // Preview notice shown until launch. Set enabled to false to remove the banner and footer credit.
+  demo: {
+    enabled: true,
+    notice: "Preview of the new Penn Golf Club website",
+    detail: "This is a preview built by Digital Inspirations for Penn Golf Club. Content has been carried over from the current website and still needs to be checked by the club before launch.",
+    agency: "Digital Inspirations",
+    agencyUrl: "https://www.digitalinspirations.co.uk/",
+  },
 };

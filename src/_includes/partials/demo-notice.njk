@@ -1,0 +1,8 @@
+{#- Preview notice shown until launch. Turn off with site.demo.enabled = false in src/_data/site.js. -#}
+<div class="relative z-[60] border-b border-heath-950/10 bg-sand text-xs text-heath-900 sm:text-[0.8rem] no-print" role="note" aria-label="About this website">
+  <div class="container-site flex items-center justify-center gap-x-3 py-1.5 text-center">
+    <a href="/about-this-preview/" class="inline-flex items-center gap-1.5 font-semibold hover:underline">{% icon "info", "size-3.5 text-crest-600" %}{{ site.demo.notice }}</a>
+    <span class="hidden text-heath-600 sm:inline" aria-hidden="true">·</span>
+    <a href="/about-this-preview/" class="hidden underline underline-offset-2 text-heath-800 hover:text-heath-950 sm:inline" tabindex="-1" aria-hidden="true">About this site</a>
+  </div>
+</div>

@@ -1,0 +1,27 @@
+---
+layout: layouts/page.njk
+title: About this site
+eyebrow: Preview
+heading: About this website
+intro: A preview of the new Penn Golf Club website, built by Digital Inspirations.
+permalink: /about-this-preview/
+wide: true
+---
+<div class="grid gap-12 lg:grid-cols-[minmax(0,1fr)_340px]">
+  <div class="prose-club min-w-0">
+    <p>{{ site.demo.detail }}</p>
+    <h2>What's here</h2>
+    <p>The course guide, membership, visitors and societies, hospitality, the diary and news, documents, the golf shop and contact details have been carried over from the current website. Tee times, open competition entries and the member hub stay with BRS Golf and the Members' Hub, as now. The website links straight to them.</p>
+    <h2>Fast, secure and accessible</h2>
+    <p>Photos are resized and converted to modern formats automatically, so pages load quickly on a phone signal. The site is built to WCAG 2.2 AA accessibility standards, and forms are protected from spam.</p>
+    <h2>Before launch</h2>
+    <p>The club needs to check the content, especially prices, dates and names, and confirm who should receive each form.</p>
+  </div>
+  <aside class="space-y-4 lg:sticky lg:top-32 lg:self-start">
+    <div class="card p-6">
+      <p class="eyebrow">Design &amp; build</p>
+      <p class="mt-1 font-display text-2xl font-semibold text-heath-900">{{ site.demo.agency }}</p>
+      <a href="{{ site.demo.agencyUrl }}" class="btn-dark mt-4" rel="noopener">About Digital Inspirations {% icon "arrowRight", "size-4" %}</a>
+    </div>
+  </aside>
+</div>
